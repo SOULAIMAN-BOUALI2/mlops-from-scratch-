@@ -1,0 +1,38 @@
+artifact_path: mlflow-artifacts:/1/models/m-ce117d1d67c64d3080b96f9a49c5d822/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-ce117d1d67c64d3080b96f9a49c5d822
+model_size_bytes: 2412684
+model_uuid: m-ce117d1d67c64d3080b96f9a49c5d822
+prompts: null
+run_id: 5ccc113f967646f986f60ca367976c6b
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "age", "required": true}, {"type": "double",
+    "name": "annual_income", "required": true}, {"type": "double", "name": "loan_amount",
+    "required": true}, {"type": "double", "name": "late_payments", "required": true},
+    {"type": "double", "name": "debt_to_income", "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-11-27 23:41:39.715105'

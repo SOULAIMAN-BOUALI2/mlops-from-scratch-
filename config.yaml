@@ -1,0 +1,26 @@
+data:
+  raw_path: "data/credit_data.csv"
+  train_path: "data/train.csv"
+  test_path: "data/test.csv"
+  test_size: 0.2
+  random_state: 42
+  target_col: "default_risk"
+
+mlflow:
+  tracking_uri: "http://127.0.0.1:5000"
+  experiment_name: "credit-risk-prediction"
+  registered_model_name: "CreditRiskClassifier"
+
+models:
+  random_forest:
+    n_estimators: 100
+    max_depth: 6
+    random_state: 42
+  gradient_boosting:
+    n_estimators: 120
+    learning_rate: 0.08
+    max_depth: 4
+    random_state: 42
+
+quality_gate:
+  min_f1_score: 0.78

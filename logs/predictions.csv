@@ -1,0 +1,4 @@
+timestamp,age,annual_income,loan_amount,late_payments,debt_to_income,default_risk,default_probability
+2026-11-28T11:17:38.652578,35,65000.0,10000.0,0,0.1538,0,0.0062
+2026-11-28T11:18:19.343940,23,20000.0,18000.0,3,0.9,1,0.992
+2026-11-28T14:15:54.347103,35,50000.0,10000.0,0,0.2,0,0.12

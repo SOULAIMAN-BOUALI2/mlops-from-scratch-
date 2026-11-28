@@ -1,0 +1,12 @@
+mlflow==3.18.0
+numpy==1.26.4
+opt-einsum==3.4.0
+pandas==3.0.3
+psutil==7.2.2
+pytest==9.1.1
+rich==14.3.2
+scikit-learn==1.9.0
+scipy==1.15.3
+skops==0.16.0
+torch==2.12.1
+tqdm==4.67.3
